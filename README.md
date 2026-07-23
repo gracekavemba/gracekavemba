@@ -1,33 +1,49 @@
-# Hi there, I'm Grace Ndunda! 👋 
+# Hi there, I'm Grace Ndunda! 
 
-### 🎓 MSc Data Science Candidate (OUK) | Research Professional | Founder, Gravina Tech Academy
+### 🎓 MSc Data Science Candidate (OUK) | Data Analyst | Founder, Gravina Tech Academy
 
-Analytical and detail-oriented **Data Scientist** and **Research Professional** with a background in Business Information Technology. I specialize in bridging the gap between technical data systems and public sector governance. 
+Analytical and detail-oriented Data Scientist, Business IT graduate, and Research Professional. I specialize in bridging the gap between technical data systems, business intelligence, and public sector governance. 
 
-Currently balancing advanced studies in **Data Science & AI** with the growth of **Gravina Tech Academy**, a platform dedicated to youth empowerment through technology.
+Currently balancing advanced studies in Data Science & AI with the growth of **Gravina Tech Academy**, a platform dedicated to youth empowerment through technology.
 
 ---
 
-### 🛠 My Technical Toolkit
-- **Data Analytics:** Python (Pandas, NumPy, Matplotlib), SQL (PostgreSQL), Advanced Excel
+##  My Technical Toolkit
+
+- **Data Analytics:** Python (Pandas, NumPy, Matplotlib), SQL (PostgreSQL, MySQL, SQLite3), Advanced Excel
+- **Business Intelligence:** Power BI, Tableau Dashboard Design, DAX Formulas
 - **Emerging Tech:** Generative AI Applications, Cloud Computing & DevOps (OUK 2025)
-- **Security & Research:** Cybersecurity (UoN), Research Methodology, Statistical Analysis
-- **DevOps/Web:** Git, GitHub, VS Code, Netlify, HTML/CSS/JS
+- **Security & Research:** Cybersecurity Training (UoN), Research Methodology, Statistical Analysis
+- **DevOps/Web:** Git, GitHub, VS Code, Netlify, Firebase, HTML5/CSS3/JavaScript
 
 ---
 
-### 🚀 Key Projects & Leadership
-- **[Gravina Tech Academy](https://gravina-tech-academy.netlify.app/)**: Founder and Lead Developer. Built a functional interface to connect students with digital opportunities.
-- **Cyber Threat Detection Dashboard**: Developed a project focused on identifying and visualizing security anomalies.
-- **Machine Learning Applications**: Projects ranging from Weather Prediction to Credit Card Fraud Detection (see pinned repos below).
-- **Public Sector Governance**: Served as an ICT & Research Attaché for the Makueni County Assembly, supporting legislative reporting and committee workflows.
+## Featured Production Projects (Pinned Below)
+
+###  1. Automated Market Intelligence & Ingestion Pipeline
+- **Core Tech:** Python 3.11, Pandas, SQLite3, HTML/CSS, Edge Serverless Deployment (Netlify)
+- **What it does:** An automated ETL data pipeline that pulls live crypto data vectors, executes conditional threshold filtering ($\pm2.0\%$ volatility rules) via Pandas, archives logs in an internal SQL database, and automatically compiles an optimized business report.
+- **Live Deployment:** https://ndunda-market-alert-bot.netlify.app/
+
+###  2. Nairobi Retail FMCG & M-PESA Cash Flow Dashboard
+- **Core Tech:** Power BI Desktop, Localized FMCG Dataset, Interactive Relational Modeling
+- **What it does:** A comprehensive corporate Business Intelligence control panel tracking over 2M KES in sales across Nairobi. Discovered that digital channels control 74.8% of market volume, leading with Credit Cards (40.4%) and Lipa Na M-PESA (34.4%).
+- **Documentation:** Check out the full audit report file (`REPORT.md`) in the repository below.
 
 ---
 
-### 📈 Current Focus
-- 📚 **Master of Science in Data Science**: Researching advanced AI and data-driven policy solutions.
-- 💡 **Building in Public**: Actively documenting the growth of Gravina Tech and my journey as a Founder-Mum in tech.
-- 🎯 **Seeking**: To leverage my research and analytical skills in high-integrity environments.
+##  Professional Leadership & Experience
+
+- **Founder & Lead Developer | Gravina Tech Academy:** Engineered a live, responsive web portal connected to a real-time backend to help youth discover digital skills and employment ecosystems.
+- **ICT & Research Assistant | Makueni County Assembly:** Streamlined public sector operations by managing computer network infrastructure and supporting legislative committee reporting workflows.
+
+---
+
+## 📊 Current Focus & Journey
+
+- 📚 **Master of Science in Data Science:** Researching advanced AI frameworks and data-driven public policy solutions.
+- 💡 **Building in Public:** Documenting technical pipelines, BI dash building, and my journey as a **Founder-Mum** in tech.
+- 🎯 **Seeking:** High-integrity data analytics, technical support, or business intelligence engineering opportunities.
 
 ---
 
