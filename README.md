@@ -1,6 +1,6 @@
 # Hi there, I'm Grace Ndunda! 
 
-### 🎓 MSc Data Science Candidate (OUK) | Data Analyst | Founder, Gravina Tech Academy
+###  MSc Data Science Candidate (OUK) | Data Analyst | Founder, Gravina Tech Academy
 
 Analytical and detail-oriented Data Scientist, Business IT graduate, and Research Professional. I specialize in bridging the gap between technical data systems, business intelligence, and public sector governance. 
 
@@ -53,7 +53,7 @@ Currently balancing advanced studies in Data Science & AI with the growth of **G
 
 ---
 
-### 📫 Connect With Me
+###  Connect With Me
 - **LinkedIn:** [Grace Ndunda](https://www.linkedin.com/in/gracendunda/)
 - **Business:** [Gravina Tech Academy](https://gravina-tech-academy.netlify.app/)
 - **Email:** gracendunda81@gmail.com
