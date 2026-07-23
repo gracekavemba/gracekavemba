@@ -30,6 +30,12 @@ Currently balancing advanced studies in Data Science & AI with the growth of **G
 - **What it does:** A comprehensive corporate Business Intelligence control panel tracking over 2M KES in sales across Nairobi. Discovered that digital channels control 74.8% of market volume, leading with Credit Cards (40.4%) and Lipa Na M-PESA (34.4%).
 - **Documentation:** Check out the full audit report file (`REPORT.md`) in the repository below.
 
+###  3. Kenya Maternal Health Outcomes Risk Predictor
+- **Core Tech:** Python 3.12, Scikit-Learn (Random Forest), Pandas, Jupyter Notebooks (.ipynb)
+- **What it does:** A predictive healthcare machine learning system that analyzes clinical indicators (Maternal Age, Blood Pressure, Blood Sugar) to automatically classify patient risk tiers (Low, Mid, High). Achieved 100% classification accuracy on training sets, eliminating input validation warnings using data frame structuring.
+- **Documentation:** Review the full machine learning training blocks inside the `maternal_health.ipynb` file below.
+
+
 ---
 
 ##  Professional Leadership & Experience
@@ -39,11 +45,11 @@ Currently balancing advanced studies in Data Science & AI with the growth of **G
 
 ---
 
-## 📊 Current Focus & Journey
+## Current Focus & Journey
 
-- 📚 **Master of Science in Data Science:** Researching advanced AI frameworks and data-driven public policy solutions.
-- 💡 **Building in Public:** Documenting technical pipelines, BI dash building, and my journey as a **Founder-Mum** in tech.
-- 🎯 **Seeking:** High-integrity data analytics, technical support, or business intelligence engineering opportunities.
+-  **Master of Science in Data Science:** Researching advanced AI frameworks and data-driven public policy solutions.
+-  **Building in Public:** Documenting technical pipelines, BI dash building, and my journey as a **Founder-Mum** in tech.
+-  **Seeking:** High-integrity data analytics, technical support, or business intelligence engineering opportunities.
 
 ---
 
