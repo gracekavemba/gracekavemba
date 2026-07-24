@@ -34,6 +34,11 @@ Currently balancing advanced studies in Data Science & AI with the growth of **G
 - **Core Tech:** Python 3.12, Scikit-Learn (Random Forest), Pandas, Jupyter Notebooks (.ipynb)
 - **What it does:** A predictive healthcare machine learning system that analyzes clinical indicators (Maternal Age, Blood Pressure, Blood Sugar) to automatically classify patient risk tiers (Low, Mid, High). Achieved 100% classification accuracy on training sets, eliminating input validation warnings using data frame structuring.
 - **Documentation:** Review the full machine learning training blocks inside the `maternal_health.ipynb` file below.
+###  4. EcoStream Hub — Full-Stack Ingestion Platform
+* **Architecture Pipeline:** Python, FastAPI, SQLite3, HTML5/CSS3, JavaScript (Fetch API Engine)
+* **What it does:** An integrated full-stack environmental metrics data pipeline designed to replace manual spreadsheet errors with strict server-side validation models.
+* **Core Engineering Achievement:** Designed a unified single-port workspace using relative routing scripts to completely eliminate cross-origin browser resource restrictions (CORS blocks).
+* **Source Code:** [GitHub Code Repository](https://github.com/gracekavemba/ecostream-hub)
 
 
 ---
