@@ -38,7 +38,7 @@ Currently balancing advanced studies in Data Science & AI with the growth of **G
 * **Architecture Pipeline:** Python, FastAPI, SQLite3, HTML5/CSS3, JavaScript (Fetch API Engine)
 * **What it does:** An integrated full-stack environmental metrics data pipeline designed to replace manual spreadsheet errors with strict server-side validation models.
 * **Core Engineering Achievement:** Designed a unified single-port workspace using relative routing scripts to completely eliminate cross-origin browser resource restrictions (CORS blocks).
-* **Source Code:** [GitHub Code Repository](https://github.com/gracekavemba/ecostream-hub)
+* **Source Code:** [GitHub Code Repository](https://github.com/gracekavemba/ecostream-hub) **live demo:** [Render link](https://ecostream-hub.onrender.com/)
 
 
 ---
