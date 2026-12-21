@@ -59,7 +59,6 @@ Currently balancing advanced studies in Data Science & AI with leading **Gravina
 * **Open To:** Remote **Data Analyst**, **BI Analyst**, **Data Operations**, and **Technical Support Specialist** opportunities.
 
 ---
-
 ###  Connect With Me
 - **LinkedIn:** [Grace Ndunda](https://www.linkedin.com/in/gracendunda/)
 - **Business:** [Gravina Tech Academy](https://gravina-tech-academy.netlify.app/)
