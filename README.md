@@ -1,60 +1,62 @@
-# Hi there, I'm Grace Ndunda! 
+# Hi there, I'm Grace Ndunda! 👋
 
-###  MSc Data Science Candidate (OUK) | Data Analyst | Founder, Gravina Tech Academy
+### MSc Data Science Candidate (OUK) | Data & BI Analyst | Founder, Gravina Tech Academy
 
-Analytical and detail-oriented Data Scientist, Business IT graduate, and Research Professional. I specialize in bridging the gap between technical data systems, business intelligence, and public sector governance. 
+Analytical and detail-oriented Data Analyst, Business IT graduate, and Research Professional. I specialize in bridging the gap between raw data engineering, business intelligence storytelling, and technical operations.
 
-Currently balancing advanced studies in Data Science & AI with the growth of **Gravina Tech Academy**, a platform dedicated to youth empowerment through technology.
+Currently balancing advanced studies in Data Science & AI with leading **Gravina Tech Academy**, a platform dedicated to empowering youth with practical digital skills.
 
----
-
-##  My Technical Toolkit
-
-- **Data Analytics:** Python (Pandas, NumPy, Matplotlib), SQL (PostgreSQL, MySQL, SQLite3), Advanced Excel
-- **Business Intelligence:** Power BI, Tableau Dashboard Design, DAX Formulas
-- **Emerging Tech:** Generative AI Applications, Cloud Computing & DevOps (OUK 2025)
-- **Security & Research:** Cybersecurity Training (UoN), Research Methodology, Statistical Analysis
-- **DevOps/Web:** Git, GitHub, VS Code, Netlify, Firebase, HTML5/CSS3/JavaScript
+📊 **Tableau Public Portfolio:** https://tableau.com
 
 ---
 
-## Featured Production Projects (Pinned Below)
+### 🛠️ My Technical Toolkit
+* **Data Analytics & ETL:** Python (Pandas, NumPy, Matplotlib), SQL (PostgreSQL, MySQL, SQLite3), Advanced Excel
+* **Business Intelligence:** Power BI, Tableau Dashboard Design, DAX Formulas, KPI Storytelling
+* **Emerging Tech & AI:** Generative AI Applications, Prompt Evaluation, Cloud Computing & DevOps (OUK 2025)
+* **Security & Research:** Cybersecurity Training (UoN), Research Methodology, Statistical Analysis
+* **DevOps & Web:** Git, GitHub, VS Code, FastAPI, Netlify, Firebase, HTML5/CSS3/JavaScript
 
-###  1. Automated Market Intelligence & Ingestion Pipeline
-- **Core Tech:** Python 3.11, Pandas, SQLite3, HTML/CSS, Edge Serverless Deployment (Netlify)
-- **What it does:** An automated ETL data pipeline that pulls live crypto data vectors, executes conditional threshold filtering ($\pm2.0\%$ volatility rules) via Pandas, archives logs in an internal SQL database, and automatically compiles an optimized business report.
-- **Live Deployment:** https://ndunda-market-alert-bot.netlify.app/
+---
 
-###  2. Nairobi Retail FMCG & M-PESA Cash Flow Dashboard
-- **Core Tech:** Power BI Desktop, Localized FMCG Dataset, Interactive Relational Modeling
-- **What it does:** A comprehensive corporate Business Intelligence control panel tracking over 2M KES in sales across Nairobi. Discovered that digital channels control 74.8% of market volume, leading with Credit Cards (40.4%) and Lipa Na M-PESA (34.4%).
-- **Documentation:** Check out the full audit report file (`REPORT.md`) in the repository below.
+### 🚀 Featured Production Projects (Pinned Below)
 
-###  3. Kenya Maternal Health Outcomes Risk Predictor
-- **Core Tech:** Python 3.12, Scikit-Learn (Random Forest), Pandas, Jupyter Notebooks (.ipynb)
-- **What it does:** A predictive healthcare machine learning system that analyzes clinical indicators (Maternal Age, Blood Pressure, Blood Sugar) to automatically classify patient risk tiers (Low, Mid, High). Achieved 100% classification accuracy on training sets, eliminating input validation warnings using data frame structuring.
-- **Documentation:** Review the full machine learning training blocks inside the `maternal_health.ipynb` file below.
-###  4. EcoStream Hub — Full-Stack Ingestion Platform
-* **Architecture Pipeline:** Python, FastAPI, SQLite3, HTML5/CSS3, JavaScript (Fetch API Engine)
+#### 1. Global SaaS Support & SLA Operations Pipeline
+* **Core Tech:** Python (Pandas, NumPy), SQLite3, SQL, Tableau Public
+* **What it does:** An end-to-end support operations ETL and analytics pipeline that cleans 5,000+ raw ticket logs, calculates Service Level Agreement (SLA) compliance across priority tiers and regions, and visualizes resolution bottlenecks.
+* **Key Business Finding:** Proved that breaching SLAs more than doubles average resolution time (from 17.24 hrs to 34.88 hrs) and drops Customer Satisfaction (CSAT) by nearly 1 full star (3.79 to 2.83), with Critical API Integration tickets showing the highest breach risk (38.33% compliance).
+* **Live Interactive Dashboard:** https://tableau.com
+* **Source Code:** https://github.com
+
+#### 2. Automated Market Intelligence & Ingestion Pipeline
+* **Core Tech:** Python 3.11, Pandas, SQLite3, HTML/CSS, Edge Serverless Deployment (Netlify)
+* **What it does:** An automated ETL data pipeline that pulls live crypto market data, executes conditional threshold filtering ($\pm 2.0\%$ volatility rules) via Pandas, archives logs in an internal SQL database, and compiles an automated market snapshot report.
+* **Live Deployment:** https://ndunda-market-alert-bot.netlify.app/
+* **Source Code:** https://github.com
+
+#### 3. Nairobi Retail FMCG & M-PESA Cash Flow Dashboard
+* **Core Tech:** Power BI Desktop, Localized FMCG Dataset, Relational Data Modeling
+* **What it does:** A corporate Business Intelligence control panel tracking over **2M KES** in retail sales across Nairobi. Discovered that digital payment channels drive **74.8%** of total volume, led by Credit Cards (40.4%) and Lipa Na M-PESA (34.4%).
+* **Source Code & Audit Report:** https://github.com
+
+#### 4. EcoStream Hub — Full-Stack Ingestion Platform
+* **Core Tech:** Python, FastAPI, SQLite3, HTML5/CSS3, JavaScript (Fetch API)
 * **What it does:** An integrated full-stack environmental metrics data pipeline designed to replace manual spreadsheet errors with strict server-side validation models.
-* **Core Engineering Achievement:** Designed a unified single-port workspace using relative routing scripts to completely eliminate cross-origin browser resource restrictions (CORS blocks).
-* **Source Code:** [GitHub Code Repository](https://github.com/gracekavemba/ecostream-hub) **live demo:** [Render link](https://ecostream-hub.onrender.com/)
-
-
----
-
-##  Professional Leadership & Experience
-
-- **Founder & Lead Developer | Gravina Tech Academy:** Engineered a live, responsive web portal connected to a real-time backend to help youth discover digital skills and employment ecosystems.
-- **ICT & Research Assistant | Makueni County Assembly:** Streamlined public sector operations by managing computer network infrastructure and supporting legislative committee reporting workflows.
+* **Core Engineering Achievement:** Engineered a unified single-port workspace using relative routing scripts to eliminate cross-origin browser resource restrictions (CORS blocks).
+* **Source Code:** https://github.com
 
 ---
 
-## Current Focus & Journey
+### 💼 Professional Leadership & Experience
+* **Founder & Lead Developer | Gravina Tech Academy:** Engineered a live, responsive web portal connected to a real-time backend to help youth discover digital skills and remote work opportunities.
+* **ICT & Research Assistant | Makueni County Assembly:** Streamlined public sector operations by managing computer network infrastructure, troubleshooting technical systems, and supporting legislative committee reporting workflows.
 
--  **Master of Science in Data Science:** Researching advanced AI frameworks and data-driven public policy solutions.
--  **Building in Public:** Documenting technical pipelines, BI dash building, and my journey as a **Founder-Mum** in tech.
--  **Seeking:** High-integrity data analytics, technical support, or business intelligence engineering opportunities.
+---
+
+### 🌱 Current Focus & Journey
+* **Master of Science in Data Science:** Researching advanced AI frameworks and data-driven business & policy solutions.
+* **Building in Public:** Documenting end-to-end data pipelines, BI dashboards, and my journey as a Founder-Mum in tech.
+* **Open To:** Remote **Data Analyst**, **BI Analyst**, **Data Operations**, and **Technical Support Specialist** opportunities.
 
 ---
 
